@@ -1,3 +1,7 @@
+# HOTSWPAMOD
+
+This branch contains a modification so that the hotswap pcb version has the same layout compatibility as the solder version. Following is the original repositori README:
+
 # Serendipity
 ![Serendipity in silver top with "brass" DDD logo badge color. Keycap set is JTK Grìseann, a WoB set with green US-International sublegends. Background is a series of interlocking swirls and circles in dark blue, light blue, teal, and white with yellow "flower" symbols.](https://i.imgur.com/6CTma06.jpg)
 

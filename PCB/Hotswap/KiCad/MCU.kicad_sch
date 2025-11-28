@@ -5222,7 +5222,7 @@
 				)
 			)
 		)
-		(property "Value" "Reset"
+		(property "Value" "Boot"
 			(at 106.68 52.705 0)
 			(effects
 				(font
@@ -5735,7 +5735,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_PUSH"
+		(property "Value" "Reset"
 			(at 166.37 21.59 0)
 			(effects
 				(font
